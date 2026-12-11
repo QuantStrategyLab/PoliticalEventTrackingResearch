@@ -1,9 +1,6 @@
 {
   "action_files": [
-    ".github/workflows/ci.yml",
-    ".github/workflows/docs-check.yml",
-    ".github/workflows/engineering-governance.yml",
-    ".github/workflows/source_event_pipeline.yml"
+    ".github/workflows/ci.yml"
   ],
   "files": [
     "pyproject.toml",
